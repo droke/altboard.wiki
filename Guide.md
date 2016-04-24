@@ -1,9 +1,6 @@
 # How to
 ##Requirements
-This can be modified relatively easily if you want to use another admin mod, but it was made for ULX.
-
-ULX - for right click menu functionality
-UTime - so you don't run out of time
+Requires ULX and UTime for full functionality, but it will work with Evolve or my own Fusion, just with some bugs that YOU can deal with. :)
 
 ##Install
 Put [altboard2.lua](https://github.com/droke/altboard/blob/master/altboard2.lua) in your lua/autorun folder.
