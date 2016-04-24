@@ -1,6 +1,6 @@
 # How to
 ##Install
-Put altboard2.lua in your lua/autorun folder.
+Put [altboard2.lua](https://github.com/droke/altboard/blob/master/altboard2.lua) in your lua/autorun folder.
 
 ##Server Customization
 ### altboard_name
