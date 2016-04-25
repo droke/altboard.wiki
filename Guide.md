@@ -1,6 +1,6 @@
 # How to
 ##Requirements
-Requires ULX and UTime for full functionality, but it will work with Evolve or my own Fusion, just with some bugs that YOU can deal with. :)
+Requires ULX and UTime for full functionality, but it will work with Evolve or my own Fusion.
 
 ##Install
 Put [altboard2.lua](https://github.com/droke/altboard/blob/master/altboard2.lua) in your lua/autorun folder.
