@@ -38,6 +38,9 @@ set a custom team colour on your player row
 ##Scoreboard
 ![](http://images.akamai.steamusercontent.com/ugc/501399319871304940/9B6DA9508C0C0C703084D8FC8E3C32AFA93DD368/)
 
+##Rules Page
+![](http://images.akamai.steamusercontent.com/ugc/501399319871304355/DE303C5AF1F7C8460DA8811E637AA49249E44B54/)
+
 ##Title Tooltip -- old version
 ![](http://images.akamai.steamusercontent.com/ugc/501399319869875362/77166E2E77B8D58BBD01FC81E2199660A130B373/)
 
@@ -46,6 +49,3 @@ set a custom team colour on your player row
 
 ##Click Menu -- old version
 ![](http://images.akamai.steamusercontent.com/ugc/501399319869875761/F2DCF74C4C7E3E65D9319F0E8BA19075FCC5E82F/)
-
-##Rules Page
-![](http://images.akamai.steamusercontent.com/ugc/501399319871304355/DE303C5AF1F7C8460DA8811E637AA49249E44B54/)
