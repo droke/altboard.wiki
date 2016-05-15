@@ -6,30 +6,30 @@ Requires ULX and UTime for full functionality, but it will work with Evolve or m
 Put [altboard2.lua](https://github.com/droke/altboard/blob/master/altboard2.lua) in your lua/autorun folder.
 
 ##Server Customization
-### altboard_name
+### altboard2_name
 main title in the scoreboard
-### altboard_desc
+### altboard2_desc
 flavour text to the right of the main title
-### altboard_colour_r
+### altboard2_colour_r
 background colour red
-### altboard_colour_g
+### altboard2_colour_g
 background colour green
-### altboard_colour_b
+### altboard2_colour_b
 background colour blue
-### altboard_groups
+### altboard2_groups
 groups usable in the set rank functionality of the drop down menu separated by comma (admin,operator,user)
-### altboard_maxteamforcustom
+### altboard2_maxteamforcustom
 maximum team id to be able to set a custom team name and colour, defaults to 25, set it to something high to let everyone do it.
 
 ##User Customization
-### altboard_speed
+### altboard2_speed
 set the animation speed when the board opens or changes size, greater than 1500 to disable the animation.
 
-### altboard_teamname
+### altboard2_teamname
 set a custom teamname/ title on your player row
 
-### altboard_teamcolour
-set a custom team colour on your player row
+### altboard2_teamcolour
+set a custom team colour on your player row - r g b
 
 
 
